@@ -359,14 +359,30 @@ section {
     .home-img img {
         width: 60vw;
     }
+    .home-content h1   {
+        font-size: 50px;
+    }
+    .home-content h3   {
+        font-size: 30px;
+    }
+    .home-content p   {
+        font-size: 18px;
+    }
     .about {
         flex-direction: column-reverse;
         text-align: center;
+    }
+    .about-img img {
+        width: 60vw;
     }
     .about h2{
         align-items: center;
         text-align: center;
         font-size: 50px;
+    }
+
+    .about p{
+        font-size: 18px;
     }
 
     .experience-content h2 {
@@ -384,8 +400,19 @@ section {
     about-img img {
         width: 58vw;
     }
-
     .contact form {
         flex-direction: column;
+    }
+    .contact h2   {
+        font-size: 50px;
+    }
+
+    .contact form .input-box,
+    .contact form .input-box2, 
+    .contact form .btn {
+        font-size: 18px;
+    }
+    .footer li{
+        font-size: 25px;
     }
 }
